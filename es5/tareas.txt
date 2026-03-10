@@ -1,0 +1,8 @@
+
+1. Aprender JS
+2. Aprende Typescript
+3. Aprender React
+4. Aprender AWS
+5. Aprender de MCP
+6. Aprender N8N
+

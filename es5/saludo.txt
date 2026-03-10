@@ -1,0 +1,1 @@
+Este es un saludo que quiero que leas desde JS y tambien soy un string
